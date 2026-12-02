@@ -8,7 +8,21 @@ Build on one of the eight recommended papers below and develop your own **algori
 
 At the end of the semester, prepare a **5-minute presentation** on your improvement or extension to the original paper and an **8-page, single-column report**.
 
-[Project requirements](#project-requirements) · [Final deliverables](#final-deliverables) · [Recommended papers](#recommended-papers)
+[Paper selection](#paper-selection) · [Submission](#submission) · [Project requirements](#project-requirements) · [Final deliverables](#final-deliverables) · [Recommended papers](#recommended-papers)
+
+## Paper Selection
+
+Please select your Course Project paper in the **Paper ID** dropdown next to your name in the online student list. Your selections will be used to arrange the final presentations.
+
+[选题登记](https://docs.qq.com/sheet/DU3N3d092TWhNeEZa?tab=000001)
+
+## Submission
+
+**Deadline: December 16, 2026, at 11:00 a.m. (China Standard Time, UTC+8).**
+
+Package your **report, code, and any other supporting materials into a single archive** and upload it using the submission link below by the deadline.
+
+[报告及代码上传链接](https://web.ugreen.cloud/web/#/file/bf5b82817d57437db83dfd96d9b6770a)
 
 ## Project Requirements
 

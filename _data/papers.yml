@@ -161,6 +161,33 @@
   topic: "Satellite Communication"
   url: "https://www.usenix.org/system/files/nsdi24-liu-lixin.pdf"
   slides: "/static_files/papers/%5BLecutre5%5D%20nsdi24_Democratizing%20Direct-to-Cell.pdf"
+- id: low-altitude-5g
+  lecture_only: true
+  title: "Unveiling Low‑Altitude 5G Performance: Linking Key Influencing Factors with UAV Flight Parameters"
+  authors: "Xinzhe Liu, Jianer Zhou, Xiaoyong Ni, Ke Luo, Zhenyu Li, Xiaofeng Tao, Weichao Li"
+  venue: "SIGCOMM"
+  year: 2026
+  topic: "5G & 6G"
+  url: "https://dl.acm.org/doi/pdf/10.1145/3789240.3829198"
+  slides: "/static_files/papers/%5BLecture6%5D%20SIGCOMM%E2%80%9826%20Unveiling%20Low%E2%80%91Altitude%205G%20Performance.pdf"
+- id: cellreplay
+  lecture_only: true
+  title: "CellReplay: Towards accurate record-and-replay for cellular networks"
+  authors: "William Sentosa, Balakrishnan Chandrasekaran, P. Brighten Godfrey, Haitham Hassanieh"
+  venue: "NSDI"
+  year: 2025
+  topic: "5G & 6G"
+  url: "https://www.usenix.org/system/files/nsdi25-sentosa.pdf"
+  slides: "/static_files/papers/%5BLecture6%5D%20NSDI2025_CellReplay-%20Towards%20accurate%20record-and-replay%20for%20cellular%20networks.pdf"
+- id: qcon
+  lecture_only: true
+  title: "QCON: Seamless QoE-Aware 5G Streaming via Multi-Connectivity"
+  authors: "Goodsol Lee, Junhong Min, Seyeon Kim, Juheon Yi, Kwang Taik Kim, Mung Chiang, Sangtae Ha, Kyunghan Lee, Saewoong Bahk"
+  venue: "NSDI"
+  year: 2026
+  topic: "5G & 6G"
+  url: "https://www.usenix.org/system/files/nsdi26-lee.pdf"
+  slides: "/static_files/papers/%5BLecture6%5D%20nsdi26_slides-qcon.pdf"
 - id: tracelab
   lecture_only: true
   title: "TraceLab: Characterizing Coding Agent Workloads for LLM Serving"
