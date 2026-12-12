@@ -109,6 +109,7 @@ Optional lecture notes in Markdown.
 | 每次课的资料 | `_lectures/*.md` |
 | 补充资料 | `materials.md` |
 | 课程项目要求及推荐论文 | `course-project.md` |
+| 课程项目展示排期 | `_data/project_presentations.yml`，每周追加一项，按 `talks` 顺序展示，`upload` 为当周课件上传链接 |
 | 继承的配色 | `_sass/_user_vars.scss` |
 | 新增页面样式 | `_sass/_graduate.scss` |
 

@@ -4,6 +4,11 @@ title: Course Project
 permalink: /course-project/
 ---
 
+<aside class="project-notice">
+  <a href="{{ '/course-project/presentation-schedule/' | relative_url }}">Project Presentation Schedule</a>
+  <p>Check your presentation date and speaking order. Prepare a <strong>5-minute presentation</strong> and upload your slides using the link for your week <strong>before 12:00 noon on your presentation day</strong> (Beijing time).</p>
+</aside>
+
 Build on one of the eight recommended papers below and develop your own **algorithm, design, or observation**. Your project must go beyond summarizing or reproducing the original paper: explain what is new and provide **experimental results or data** that support your contribution.
 
 At the end of the semester, prepare a **5-minute presentation** on your improvement or extension to the original paper and an **8-page, single-column report**.

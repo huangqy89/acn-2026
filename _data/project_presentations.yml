@@ -1,0 +1,19 @@
+- week: 15
+  date: "2026-12-16"
+  upload: "https://web.ugreen.cloud/web/#/file/c5d6750ff817434fb65e235e7d507cae"
+  talks:
+    - { presenter: 单宇恒, paper: ServeGen }
+    - { presenter: 黄馨卉, paper: ServeGen }
+    - { presenter: 李渤, paper: ServeGen }
+    - { presenter: 刘浩, paper: ServeGen }
+    - { presenter: 刘俊宇, paper: ServeGen }
+    - { presenter: 童纪侃, paper: ServeGen }
+    - { presenter: 余阳, paper: ServeGen }
+    - { presenter: 雷正华, paper: ServeGen }
+    - { presenter: 余成阳, paper: ServeGen }
+    - { presenter: 劉平樂, paper: ServeGen }
+    - { presenter: 唐立豪, paper: ServeGen }
+    - { presenter: 张仕锋, paper: ServeGen }
+    - { presenter: 陈曦, paper: ServeGen }
+    - { presenter: 丁晓琪, paper: ServeGen }
+    - { presenter: 韩睿勍, paper: ServeGen }

@@ -36,6 +36,12 @@ ul#archive .paper-list li, .paper-list li { border: 0; background: transparent; 
 .presentation-schedule .schedule-paper { width: 62%; overflow-wrap: anywhere; }
 .schedule-week, .schedule-date, .schedule-presenter { white-space: nowrap; }
 .presentation-schedule-wrapper:focus-visible { outline: 3px solid #f66733; outline-offset: 3px; }
+.project-notice { margin: 0 0 1.25rem; padding: .75rem 1rem; border-left: 4px solid #b42318; background: #fff3f2; }
+.project-notice a { color: #a01414; font-weight: bold; text-decoration: underline; }
+.project-notice p { margin: .3rem 0 0; }
+.project-session { margin: 1.5rem 0; }
+.project-order { min-width: 0; }
+.project-order th, .project-order td { padding: .45rem .65rem; }
 .skip-link { position: absolute; left: -9999px; }
 .skip-link:focus { left: 1rem; top: 1rem; z-index: 1000; background: white; padding: .75rem; }
 a:focus-visible, button:focus-visible { outline: 3px solid #f66733; outline-offset: 3px; }
