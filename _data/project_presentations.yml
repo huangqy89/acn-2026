@@ -10,9 +10,57 @@
     - { presenter: 童纪侃, paper: ServeGen }
     - { presenter: 余阳, paper: ServeGen }
     - { presenter: 雷正华, paper: ServeGen }
-    - { presenter: 余成阳, paper: ServeGen }
     - { presenter: 唐立豪, paper: ServeGen }
     - { presenter: 张仕锋, paper: ServeGen }
     - { presenter: 陈曦, paper: ServeGen }
     - { presenter: 丁晓琪, paper: ServeGen }
     - { presenter: 韩睿勍, paper: ServeGen }
+    - { presenter: 李俊艺, paper: SimAI }
+- week: 16
+  date: "2026-12-23"
+  upload: "https://web.ugreen.cloud/web/#/file/6bb96b85decb4bf5ae9c095e9221d797"
+  talks:
+    - { presenter: 黄昊, paper: ServeGen }
+    - { presenter: 陈胜能, paper: ServeGen }
+    - { presenter: 劉平樂, paper: ServeGen }
+    - { presenter: 叶俊江, paper: ServeGen }
+    - { presenter: 王国龙, paper: ServeGen }
+    - { presenter: 陈伟宁, paper: ServeGen }
+    - { presenter: 李创域, paper: ServeGen }
+    - { presenter: 武珂晗, paper: ServeGen }
+    - { presenter: 付仕豪, paper: ServeGen }
+    - { presenter: 白家豪, paper: ServeGen }
+    - { presenter: 张睿恺, paper: ServeGen }
+    - { presenter: 吴宇捷, paper: ServeGen }
+    - { presenter: 吕翰琪, paper: ServeGen }
+    - { presenter: 刘永基, paper: SimAI }
+    - { presenter: 张妞妞, paper: SimAI }
+- week: 17
+  date: "2026-12-30"
+  upload: "https://web.ugreen.cloud/web/#/file/1a5e7cc3a19f4f5cb5a1379612772a41"
+  talks:
+    - { presenter: 孙泳, paper: SimAI }
+    - { presenter: 王宇, paper: SimAI }
+    - { presenter: 李梓璇, paper: Agua }
+    - { presenter: 陈晟, paper: Agua }
+    - { presenter: 黄铖章, paper: Agua }
+    - { presenter: 姚凯文, paper: Agua }
+    - { presenter: 周光斌, paper: Agua }
+    - { presenter: 钟睿熙, paper: Agua }
+    - { presenter: 周正华, paper: StarCDN }
+    - { presenter: 田鹏宇, paper: StarCDN }
+    - { presenter: 罗凯骏, paper: StarCDN }
+    - { presenter: 窦正, paper: StarCDN }
+    - { presenter: 陈刚, paper: StarCDN }
+    - { presenter: 鲁航宇, paper: 5G Mid-Band Landscape }
+    - { presenter: 祝子扬, paper: 5G Mid-Band Landscape }
+    - { presenter: 李冬阳, paper: 5G Mid-Band Landscape }
+    - { presenter: 郑好, paper: 5G Mid-Band Landscape }
+    - { presenter: 叶建恒, paper: 5G Mid-Band Landscape }
+    - { presenter: 庞韵, paper: 5G Mid-Band Landscape }
+    - { presenter: 余成阳, paper: CoActo }
+    - { presenter: 丁紫璇, paper: CoActo }
+    - { presenter: 蔡婷, paper: Pantheon }
+    - { presenter: 李文韬, paper: Pantheon }
+    - { presenter: 王俊亚, paper: Pantheon }
+    - { presenter: 袁一清, paper: To be confirmed }

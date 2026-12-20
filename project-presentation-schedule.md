@@ -6,7 +6,7 @@ permalink: /course-project/presentation-schedule/
 
 Each student has **5 minutes** to present their contribution and key results. Upload your slides **before 12:00 noon on your presentation day** (Beijing time) using the link for your week.
 
-The schedules for **Weeks 16 and 17** will be posted here later.
+[Week 15 · Dec 16](#week-15) · [Week 16 · Dec 23](#week-16) · [Week 17 · Dec 30](#week-17)
 
 {% for session in site.data.project_presentations %}
 <section class="project-session" aria-labelledby="week-{{ session.week }}">
